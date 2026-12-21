@@ -1,14 +1,14 @@
 # Week 2 — Sales Data Analysis Using Python
 
 ## 📌 Objective
-Analyze a real-world sales dataset to identify trends, product performance, and business insights using Python (Pandas, NumPy, Matplotlib) in a Kaggle Notebook.
+Analyze a real-world sales dataset to identify trends, product performance, and business insights using Python (Pandas, NumPy, Matplotlib) in a Google colab Notebook.
 
 ## 🛠️ Tools Used
 - Python 3
 - Pandas — data loading, cleaning, aggregation
 - NumPy — numerical operations
 - Matplotlib — visualization
-- Kaggle Notebook — execution environment
+- Gogle colab Notebook — execution environment
 
 ## 📂 Dataset
 - **File:** `sales_data.csv`
