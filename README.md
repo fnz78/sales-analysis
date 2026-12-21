@@ -83,4 +83,4 @@ All groupings (category, region, channel, customer type) sum to **$5,019,265.23*
 | `outputs/*.png` | Chart images |
 
 ## 👤 Author
-[Your Name] — Week 2 Task, Data Analysis Internship
+fnz78 — Week 2 Task, Data Analysis Internship
